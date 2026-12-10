@@ -1,5 +1,59 @@
 # Changelog
 
+## [1.6.0](https://github.com/phoekerson/dynadoc/compare/v1.5.1...v1.6.0) (2026-12-10)
+
+
+### Features
+
+* **desktop:** make the desktop app usable day to day ([#122](https://github.com/phoekerson/dynadoc/issues/122)) ([a2f2f85](https://github.com/phoekerson/dynadoc/commit/a2f2f85ca88ae33e2b250a064d8c907cf85c04da))
+* **editor:** replace the floating editor buttons with a mode bar ([#97](https://github.com/phoekerson/dynadoc/issues/97)) ([adc3540](https://github.com/phoekerson/dynadoc/commit/adc3540454ba69ffb9602e48bc5389265f4ee911))
+* **home:** restructure the dashboard for a quicker, readable overview ([#53](https://github.com/phoekerson/dynadoc/issues/53)) ([db94936](https://github.com/phoekerson/dynadoc/commit/db94936f4000edc7f3f62868929035d859c766fe))
+* **new-doc:** rebuild the new document screen in the dashboard's language ([#56](https://github.com/phoekerson/dynadoc/issues/56)) ([7151934](https://github.com/phoekerson/dynadoc/commit/715193462a4b54818ac2b5f2c57e68c4824fd0c4))
+* **slides:** presentations with slideshow, live variables and .pptx ([#89](https://github.com/phoekerson/dynadoc/issues/89)) ([ea25119](https://github.com/phoekerson/dynadoc/commit/ea2511926274a7f90fce2ae98b6e640b0b17538a))
+* **spreadsheet:** keep formulas and names on xlsx import, and report what is lost ([#159](https://github.com/phoekerson/dynadoc/issues/159)) ([a8b73fd](https://github.com/phoekerson/dynadoc/commit/a8b73fd14b22ff8bbb8d53f11cb1d12d7c3d50ab))
+* **tour:** give the welcome step a readable, tinted feature grid ([#52](https://github.com/phoekerson/dynadoc/issues/52)) ([b3e56bb](https://github.com/phoekerson/dynadoc/commit/b3e56bb0e77946874748d1655e6d080a96d421b1))
+* **variables:** redesign the @ menu as an inline autocomplete ([#91](https://github.com/phoekerson/dynadoc/issues/91)) ([3664c77](https://github.com/phoekerson/dynadoc/commit/3664c77372703e566547f68310b8875bb2bddf18))
+* **variables:** share variables across files and spreadsheets ([#73](https://github.com/phoekerson/dynadoc/issues/73)) ([44b2050](https://github.com/phoekerson/dynadoc/commit/44b2050caeeadc0e268897b97a782c0904f148e9))
+
+
+### Fixes
+
+* **comments:** extract comment preview text with an inert parser ([#24](https://github.com/phoekerson/dynadoc/issues/24)) ([fe4ca3a](https://github.com/phoekerson/dynadoc/commit/fe4ca3a192fc7f375c3fd919a0f4f9f5674efdbb))
+* **deps:** close the dompurify, fabric and glob advisories ([#128](https://github.com/phoekerson/dynadoc/issues/128)) ([89e0556](https://github.com/phoekerson/dynadoc/commit/89e0556d3b9e67bf93f3589ed3990cf617a27e0c))
+* **deps:** Electron 42 and KaTeX 0.18 for the open advisories ([#121](https://github.com/phoekerson/dynadoc/issues/121)) ([c5af280](https://github.com/phoekerson/dynadoc/commit/c5af28047a1fb4cb3cf4ce78c8603f5d3b80e9e2))
+* **design:** load the CanvasKit wasm that ships with canvaskit-wasm ([#74](https://github.com/phoekerson/dynadoc/issues/74)) ([d49c8f5](https://github.com/phoekerson/dynadoc/commit/d49c8f5a029d74c6a679cdd0ff51c9e25dc63895))
+* **design:** working tools, clone-safe context menu, software fallback ([#106](https://github.com/phoekerson/dynadoc/issues/106)) ([1961603](https://github.com/phoekerson/dynadoc/commit/196160358059297579c1602b6e00a740bd22e741))
+* endless pagination from tall blocks, clone-safe slide and sheet menus ([#123](https://github.com/phoekerson/dynadoc/issues/123)) ([be3b133](https://github.com/phoekerson/dynadoc/commit/be3b133b1f0bd99c00e18e3d2fa30e64090340d6))
+* **home:** keep the icon rail and its file manager button in view ([#41](https://github.com/phoekerson/dynadoc/issues/41)) ([cfc28fe](https://github.com/phoekerson/dynadoc/commit/cfc28fe24e63d305a58720f57f13e72662df772a)), closes [#39](https://github.com/phoekerson/dynadoc/issues/39)
+* **i18n:** add the 48 missing japanese interface strings ([#35](https://github.com/phoekerson/dynadoc/issues/35)) ([118f945](https://github.com/phoekerson/dynadoc/commit/118f945b52af41c90138151872c256463529c53f)), closes [#29](https://github.com/phoekerson/dynadoc/issues/29)
+* **perf:** prevent stale dependency reloads ([#11](https://github.com/phoekerson/dynadoc/issues/11)) ([ba92fd7](https://github.com/phoekerson/dynadoc/commit/ba92fd777de0759dbb071b2c726608fc2ca33b8c))
+* **persistence:** keep first-visit documents open ([#127](https://github.com/phoekerson/dynadoc/issues/127)) ([82f67db](https://github.com/phoekerson/dynadoc/commit/82f67db85ac2979f30307293e3ea62ce773515a1)), closes [#126](https://github.com/phoekerson/dynadoc/issues/126)
+* point every link at this repository ([f1c020f](https://github.com/phoekerson/dynadoc/commit/f1c020f83726b358b9d1c5f8fea93f3d8352f288))
+* **protocol:** stop sandboxing the app's own bundle ([#65](https://github.com/phoekerson/dynadoc/issues/65)) ([e06c0f1](https://github.com/phoekerson/dynadoc/commit/e06c0f188847cbd20e1d2c14d262db66eff173a6))
+* **regions:** offer only the regions whose spoke actually answers ([#28](https://github.com/phoekerson/dynadoc/issues/28)) ([1251f9a](https://github.com/phoekerson/dynadoc/commit/1251f9a5bc1f43b61f82f8821ad252f242f55499))
+* **security:** correct chunked encryption format ([#34](https://github.com/phoekerson/dynadoc/issues/34)) ([b3fb5ba](https://github.com/phoekerson/dynadoc/commit/b3fb5ba1684f3c03b8433c9971b899fe4bf0b217))
+* setContent recursion, RTL sheet grid and narrow-ribbon direction ([#105](https://github.com/phoekerson/dynadoc/issues/105)) ([d8adaa9](https://github.com/phoekerson/dynadoc/commit/d8adaa99ef4a1eafe66759d713734c2a977fb90a))
+* **sheet:** never let typed text replace a spreadsheet document ([#162](https://github.com/phoekerson/dynadoc/issues/162)) ([f143e53](https://github.com/phoekerson/dynadoc/commit/f143e5334ef987b2450b1d54d2ed43083bac0cd3))
+* **sheet:** save web sheet data as base64 and read it back as bytes ([#169](https://github.com/phoekerson/dynadoc/issues/169)) ([4eef3b1](https://github.com/phoekerson/dynadoc/commit/4eef3b1974ad9dcb9a2ac4320693b7e8f047aba7))
+* **sheet:** show the imported cells after an .xlsx import ([#168](https://github.com/phoekerson/dynadoc/issues/168)) ([e30de05](https://github.com/phoekerson/dynadoc/commit/e30de054e0feae7a42ebb03612117587963b85ff))
+* **slides:** open one working slideshow window on the web ([#166](https://github.com/phoekerson/dynadoc/issues/166)) ([de1f9ef](https://github.com/phoekerson/dynadoc/commit/de1f9ef50f1d2db8e4c3c07c4d17bb627175a6cc))
+* **splash:** scope the splash screen's generic selectors to #app-splash ([#50](https://github.com/phoekerson/dynadoc/issues/50)) ([2c8bca2](https://github.com/phoekerson/dynadoc/commit/2c8bca2c556ccba7d535d66c797c63a8c4b892bc))
+* **tour:** ease the popover height between onboarding steps ([#51](https://github.com/phoekerson/dynadoc/issues/51)) ([491bb39](https://github.com/phoekerson/dynadoc/commit/491bb39765637d8d805cb0bbd5177f711fb855d0))
+* **tour:** make the onboarding buttons readable and move skip away from next ([#43](https://github.com/phoekerson/dynadoc/issues/43)) ([f77c86b](https://github.com/phoekerson/dynadoc/commit/f77c86ba96d9d9d40e0338a87284703032740edb)), closes [#38](https://github.com/phoekerson/dynadoc/issues/38)
+* **tour:** make the onboarding progress indicator follow the tour ([#42](https://github.com/phoekerson/dynadoc/issues/42)) ([fdccf47](https://github.com/phoekerson/dynadoc/commit/fdccf472798082df96c241e3937af9046300bfc1)), closes [#37](https://github.com/phoekerson/dynadoc/issues/37)
+* **variables:** keep text values that look like dates as typed ([#96](https://github.com/phoekerson/dynadoc/issues/96)) ([dea9adc](https://github.com/phoekerson/dynadoc/commit/dea9adcda4c6cb44e4d719e35888349ba801b019))
+* **variables:** keep the sheet variable dropdown open while typing ([#88](https://github.com/phoekerson/dynadoc/issues/88)) ([60bb4ef](https://github.com/phoekerson/dynadoc/commit/60bb4efd45d3c27b9796c663797f99a19134c6b4))
+* **variables:** stop reading vars.json on every variable lookup ([#95](https://github.com/phoekerson/dynadoc/issues/95)) ([3c00160](https://github.com/phoekerson/dynadoc/commit/3c001601cf7810e4456b11625baadf95cab2a280))
+* **web:** give each design its own file instead of one at the drive root ([#161](https://github.com/phoekerson/dynadoc/issues/161)) ([04e5362](https://github.com/phoekerson/dynadoc/commit/04e5362e353630636322897f2597281271a76e28))
+
+
+### Documentation
+
+* **architecture:** describe the current client and its boundaries ([#102](https://github.com/phoekerson/dynadoc/issues/102)) ([04eeb1e](https://github.com/phoekerson/dynadoc/commit/04eeb1e5b1a6f33a555662a8681b352ae8b341bc))
+* credit co-authors, a model included ([#32](https://github.com/phoekerson/dynadoc/issues/32)) ([41f898e](https://github.com/phoekerson/dynadoc/commit/41f898e37b59274cbf84fe5e03b675ddf35deec6))
+* default the example env to the stub, not to production ([#21](https://github.com/phoekerson/dynadoc/issues/21)) ([3e70b67](https://github.com/phoekerson/dynadoc/commit/3e70b67ac48a90f4a110911b8bfe4861b64f7bf9))
+* **i18n:** adopt preferred Japanese phrasings from [#36](https://github.com/phoekerson/dynadoc/issues/36) ([#60](https://github.com/phoekerson/dynadoc/issues/60)) ([0479ec5](https://github.com/phoekerson/dynadoc/commit/0479ec5ae3fc0d377d810827fc0695b03325fe9c))
+
 ## [1.5.1](https://github.com/dynadoc/dynadoc/compare/v1.5.0...v1.5.1) (2026-11-28)
 
 
